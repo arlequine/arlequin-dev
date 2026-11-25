@@ -9,6 +9,7 @@ import './index.css'
 import 'bootstrap/dist/css/bootstrap.min.css';
 import Blog from './pages/Blog.tsx';
 import Home from './pages/Home.tsx';
+import NotFound from './pages/NotFound.tsx';
 import client from './apollo/apolloClient.js';
 import { ApolloProvider } from '@apollo/client';
 import './index.css'
@@ -25,6 +26,10 @@ const router = createBrowserRouter([
 		{
 			path:'/blog',
 			element: <Blog />
+		},
+		{
+			path:'*',
+			element: <NotFound />
 		}
 	]
   }
